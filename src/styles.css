@@ -1,0 +1,613 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #1f1f1f;
+  background: #fff;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.narrow {
+  max-width: 760px;
+}
+
+.section {
+  padding: 64px 0;
+}
+
+.light-bg {
+  background: #faf7f5;
+}
+
+.announcement-bar {
+  background: #1f1f1f;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.header {
+  border-bottom: 1px solid #ececec;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.desktop-nav {
+  display: flex;
+  gap: 24px;
+}
+
+.desktop-nav a {
+  font-weight: 500;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-btn,
+.menu-btn {
+  background: #f5f5f5;
+  border: none;
+  padding: 10px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.cart-btn {
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #111;
+  color: #fff;
+  font-size: 12px;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.menu-btn {
+  display: none;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+.hero {
+  padding: 72px 0;
+  background: #fcf6f2;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 32px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  color: #8a6b5c;
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.hero-text {
+  color: #555;
+  margin-bottom: 24px;
+  max-width: 560px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.hero-image {
+  border-radius: 20px;
+  height: 500px;
+  object-fit: cover;
+}
+
+.btn {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-primary {
+  background: #111;
+  color: #fff;
+}
+
+.btn-outline {
+  border: 1px solid #111;
+  background: transparent;
+  color: #111;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.section-title h2 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.section-title p {
+  color: #666;
+}
+
+.collection-grid,
+.product-grid,
+.benefit-grid,
+.testimonial-grid,
+.footer-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.collection-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.collection-card {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  min-height: 320px;
+}
+
+.collection-card img {
+  height: 320px;
+  object-fit: cover;
+}
+
+.collection-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,.5), rgba(0,0,0,.05));
+  display: flex;
+  align-items: end;
+  padding: 20px;
+  color: #fff;
+}
+
+.product-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.product-card {
+  border: 1px solid #ececec;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.product-image-wrap {
+  position: relative;
+}
+
+.product-image {
+  height: 280px;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #111;
+  color: #fff;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.product-content {
+  padding: 16px;
+}
+
+.product-category {
+  color: #8b8b8b;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.product-title {
+  font-size: 18px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.rating-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.muted {
+  color: #777;
+}
+
+.price-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.price {
+  font-weight: 700;
+}
+
+.compare-price {
+  color: #999;
+  text-decoration: line-through;
+}
+
+.discount {
+  color: #0a7a33;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.benefit-grid,
+.testimonial-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.benefit-card,
+.testimonial-card,
+.content-card,
+.cart-summary,
+.faq-item,
+.newsletter {
+  border: 1px solid #ececec;
+  border-radius: 18px;
+  padding: 24px;
+  background: #fff;
+}
+
+.benefit-icon {
+  margin-bottom: 12px;
+}
+
+.newsletter {
+  text-align: center;
+  background: #fcf6f2;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.newsletter-form input,
+.content-card input,
+.content-card textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-top: 12px;
+}
+
+.page-header {
+  margin-bottom: 28px;
+}
+
+.page-header h1 {
+  font-size: 40px;
+  margin-bottom: 6px;
+}
+
+.filter-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.filter-btn,
+.size-btn {
+  border: 1px solid #ddd;
+  background: #fff;
+  padding: 10px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.active-filter,
+.active-size {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+}
+
+.product-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.product-detail-image {
+  border-radius: 20px;
+  height: 560px;
+  object-fit: cover;
+}
+
+.product-info h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.detail-price {
+  margin: 16px 0;
+}
+
+.detail-desc {
+  color: #555;
+  margin-bottom: 18px;
+}
+
+.benefits-list,
+.size-options,
+.trust-badges,
+.footer-links,
+.socials,
+.contact-grid,
+.qty-box,
+.summary-row,
+.cart-grid {
+  display: flex;
+  gap: 12px;
+}
+
+.benefits-list {
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.benefit-pill {
+  background: #f5f5f5;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.size-section {
+  margin-bottom: 18px;
+}
+
+.trust-badges {
+  flex-direction: column;
+  margin-top: 18px;
+}
+
+.trust-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #444;
+}
+
+.cart-grid {
+  align-items: start;
+}
+
+.cart-grid > div:first-child {
+  flex: 2;
+}
+
+.cart-summary {
+  flex: 1;
+  position: sticky;
+  top: 120px;
+}
+
+.summary-row {
+  justify-content: space-between;
+  margin: 12px 0;
+}
+
+.total-row {
+  border-top: 1px solid #ececec;
+  padding-top: 12px;
+  font-weight: 700;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 120px 1fr auto;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid #ececec;
+}
+
+.cart-item-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.qty-box {
+  align-items: center;
+}
+
+.qty-box button,
+.remove-btn {
+  border: 1px solid #ddd;
+  background: #fff;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  border: 1px dashed #ddd;
+  border-radius: 20px;
+}
+
+.faq-list {
+  display: grid;
+  gap: 16px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.footer {
+  background: #111;
+  color: #fff;
+  margin-top: 60px;
+  padding-top: 50px;
+}
+
+.footer-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.footer-links {
+  flex-direction: column;
+}
+
+.socials {
+  align-items: center;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,.12);
+  padding: 18px 0;
+  margin-top: 30px;
+  color: #ccc;
+}
+
+@media (max-width: 900px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .menu-btn {
+    display: inline-block;
+  }
+
+  .mobile-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 4% 16px;
+  }
+
+  .hero-grid,
+  .product-detail-grid,
+  .footer-grid,
+  .collection-grid,
+  .product-grid,
+  .benefit-grid,
+  .testimonial-grid,
+  .contact-grid,
+  .cart-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-grid,
+  .collection-grid,
+  .benefit-grid,
+  .testimonial-grid {
+    display: grid;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero-image,
+  .product-detail-image {
+    height: auto;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .cart-item {
+    grid-template-columns: 1fr;
+  }
+}
